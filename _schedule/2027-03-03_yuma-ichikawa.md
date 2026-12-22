@@ -6,7 +6,7 @@ name: 市川佑馬
 name_en: Yuma Ichikawa
 affiliation: 富士通人工知能研究所, 理研AIP
 website: https://ichikawa-laboratory.com/
-topic: TBA
+topic: "大規模言語モデルの圧縮（仮）"
 abstract: TBA
 display: true
 ---
