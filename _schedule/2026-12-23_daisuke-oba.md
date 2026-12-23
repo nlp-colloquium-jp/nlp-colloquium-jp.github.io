@@ -13,4 +13,4 @@ abstract: 拡散言語モデルは、自己回帰型言語モデルとは異な�
 display: true
 ---
 
-[[論文1]](https://openreview.net/pdf?id=PzhNnMepgl) (ICLR 2026) [[論文2]](https://openreview.net/pdf?id=Jd9XMjrCiK) (NeurIPS 2026) 
+[[スライド]](https://drive.google.com/file/d/1Fu9iAQ55MRvmV_B5NVGyLXUUUXV4yviY/view) [[論文1]](https://openreview.net/pdf?id=PzhNnMepgl) (ICLR 2026) [[論文2]](https://openreview.net/pdf?id=Jd9XMjrCiK) (NeurIPS 2026) 
