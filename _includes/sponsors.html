@@ -1,12 +1,17 @@
-<h2>スポンサー</h2>
+<h2 id="sponsors">スポンサー</h2>
   {% for sponsor_group in site.data.sponsors.Sponsors %}
     <h3>{{ sponsor_group.type }}</h3>
-    <div class="row sponsors">
+    <div class="row sponsors{% if sponsor_group.tier %} sponsors-{{ sponsor_group.tier }}{% endif %}" style="--logo-width: {{ sponsor_group.box_width }}; --logo-height: {{ sponsor_group.box_height }}; --message-size: {{ sponsor_group.message_size }};">
     {% for sponsor in sponsor_group.organizations %}
       <div class="col sponsor-col">
-        {% if sponsor.url %}<a href="{{ sponsor.url }}" target="_blank">{% endif %}
-          <img src="{{ sponsor.image | prepend: '/assets/img/sponsors/' | relative_url }}" width="{{ sponsor.width }}" height="{{ sponsor.height }}" alt="{{ sponsor.name }} ロゴ"{% if sponsor.margin_left %} style="margin-left: {{ sponsor.margin_left }};"{% endif %} />
-        {% if sponsor.url %}</a>{% endif %}
+        <div class="sponsor-logo">
+          {% if sponsor.url %}<a href="{{ sponsor.url }}" target="_blank">{% endif %}
+            <img src="{{ sponsor.image | prepend: '/assets/img/sponsors/' | relative_url }}" width="{{ sponsor.width | remove: 'px' }}" alt="{{ sponsor.name }} ロゴ" />
+          {% if sponsor.url %}</a>{% endif %}
+        </div>
+        {% if sponsor.message %}
+          <p class="sponsor-message">{{ sponsor.message | escape }}</p>
+        {% endif %}
         <div class="sponsor-info">
           <p>
             {% if sponsor.url %}<a href="{{ sponsor.url }}" target="_blank">{% endif %}

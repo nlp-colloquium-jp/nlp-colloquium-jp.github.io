@@ -1,16 +1,24 @@
 Sponsors:
   - type: "プラチナスポンサー"
+    box_width: 352px
+    box_height: 135px
+    message_size: 0.9375rem
     organizations:
       - name: 株式会社博報堂DYホールディングス
         url: https://www.hakuhodody-holdings.co.jp/
         image: logo_hakuhodo_dy_holdings.jpeg
-        width: 320px
+        width: 352px
+      - name: Polaris.AI株式会社
+        url: https://polarisai.co.jp/
+        image: logo_polaris_ai.png
+        width: 352px
+        message: 言語処理の研究成果を、基幹産業の現場で動くシステムにするエンジニアを募集しています。
   - type: "ゴールドスポンサー"
+    tier: gold
+    box_width: 250px
+    box_height: 110px
+    message_size: 0.875rem
     organizations:
-      - name: 株式会社バオバブ
-        url: https://baobab-trees.com/
-        image: logo_baobab.jpeg
-        width: 250px
       - name: 株式会社IVRy
         url: https://ivry.jp/
         image: logo_ivry_latest.png
@@ -23,4 +31,4 @@ Sponsors:
         url: https://jp.corp-sansan.com/
         image: logo_sansan.png
         width: 180px
-        margin_left: 44.5px # 画像内の余白を補い、バオバブのロゴ本体と左端を揃える
+        message: 名刺・請求書・契約書を対象にNLP・基盤モデルの開発・実装
