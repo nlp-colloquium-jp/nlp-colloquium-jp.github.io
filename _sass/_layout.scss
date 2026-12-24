@@ -80,8 +80,45 @@ table#scheduleTable {
   padding-left: 10px;
   padding-right: 10px;
 }
-.sponsor-col{
+.sponsor-col {
+  min-width: min(100%, calc(var(--logo-width) + 10px));
   padding: 5px;
+}
+.sponsors-gold {
+  .sponsor-col {
+    flex: 1 0 33.333%;
+    min-width: min(100%, 220px);
+  }
+  .sponsor-logo, .sponsor-message {
+    margin-inline: auto;
+  }
+  .sponsor-logo {
+    justify-content: center;
+  }
+}
+.sponsor-logo, .sponsor-message {
+  width: var(--logo-width);
+  max-width: 100%;
+}
+.sponsor-logo {
+  display: flex;
+  align-items: center;
+  height: var(--logo-height);
+  overflow: hidden;
+
+  a, img {
+    display: block;
+    max-width: 100%;
+  }
+}
+.sponsor-message {
+  margin: 0.4rem 0 0.8rem;
+  font-size: var(--message-size);
+  line-height: 1.6;
+  text-align: center;
+  color: var(--global-text-color);
+  text-wrap: balance;
+  word-break: auto-phrase;
 }
 .sponsor-info {
   display: none;
